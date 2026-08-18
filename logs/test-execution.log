@@ -1,0 +1,211 @@
+2026-08-19 00:40:01 [TestNG-tests-1] INFO  Utils.TestListener - Starting Suite Execution: Login Tests
+2026-08-19 00:40:01 [TestNG-tests-2] INFO  Utils.TestListener - Starting Suite Execution: PIM Tests
+2026-08-19 00:40:01 [TestNG-tests-2] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:40:01 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:40:07 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:40:07 [TestNG-tests-2] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testEmptyLogin
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  tests.BaseTest - Executing Test Case #3: Empty Fields Login
+2026-08-19 00:40:17 [TestNG-tests-1] INFO  Pages.BasePage - Entering text '' into element: By.name: username
+2026-08-19 00:40:19 [TestNG-tests-2] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:40:20 [TestNG-tests-2] INFO  tests.BaseTest - Pre-condition: Logging in for PIM tests
+2026-08-19 00:40:20 [TestNG-tests-1] INFO  Pages.BasePage - Entering text '' into element: By.name: password
+2026-08-19 00:40:20 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:40:20 [TestNG-tests-1] INFO  Pages.BasePage - Element By.cssSelector: .oxd-input-field-error-message is displayed: true
+2026-08-19 00:40:20 [TestNG-tests-1] INFO  tests.BaseTest - Validation errors for empty fields verified.
+2026-08-19 00:40:20 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testEmptyLogin
+2026-08-19 00:40:24 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:40:29 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:40:29 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:40:41 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:40:43 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:40:43 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:40:43 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:40:45 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:40:45 [TestNG-tests-2] INFO  Utils.TestListener - STARTED TEST: testAddEmployeeE2E
+2026-08-19 00:40:45 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:40:45 [TestNG-tests-2] INFO  tests.BaseTest - Executing Test Case #8: End-to-End Add Employee
+2026-08-19 00:40:45 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:40:48 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Add Employee']
+2026-08-19 00:40:49 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'John' into element: By.name: firstName
+2026-08-19 00:40:50 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Doe' into element: By.name: lastName
+2026-08-19 00:40:50 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:40:55 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:40:56 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Employee List']
+2026-08-19 00:40:57 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'John' into element: By.xpath: //label[text()='Employee Name']/parent::div/following-sibling::div//input
+2026-08-19 00:40:58 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:40:58 [TestNG-tests-2] INFO  tests.BaseTest - E2E Employee creation and search verified successfully.
+2026-08-19 00:40:58 [TestNG-tests-2] INFO  Utils.TestListener - PASSED TEST: testAddEmployeeE2E
+2026-08-19 00:40:59 [TestNG-tests-2] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:40:59 [TestNG-tests-2] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:41:03 [TestNG-tests-2] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:41:03 [TestNG-tests-2] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:41:19 [TestNG-tests-2] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:41:19 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:41:29 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:41:29 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:41:29 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testFooterLink
+2026-08-19 00:41:29 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:41:32 [TestNG-tests-1] INFO  Pages.BasePage - Retrieved text 'OrangeHRM, Inc' from element: By.xpath: //a[contains(text(),'OrangeHRM, Inc')]
+2026-08-19 00:41:32 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[contains(text(),'OrangeHRM, Inc')]
+2026-08-19 00:41:36 [TestNG-tests-2] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:41:36 [TestNG-tests-2] INFO  tests.BaseTest - Pre-condition: Logging in for PIM tests
+2026-08-19 00:41:36 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:41:48 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:41:49 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:41:50 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:41:50 [TestNG-tests-2] INFO  Utils.TestListener - STARTED TEST: testAddEmployeeEmptyFirstName
+2026-08-19 00:41:50 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:41:50 [TestNG-tests-2] INFO  tests.BaseTest - Executing Test Case #7: Add Employee with Empty First Name
+2026-08-19 00:41:50 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:41:54 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Add Employee']
+2026-08-19 00:41:55 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Doe' into element: By.name: lastName
+2026-08-19 00:41:58 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:41:59 [TestNG-tests-2] INFO  Pages.BasePage - Element By.cssSelector: .oxd-input-field-error-message is displayed: true
+2026-08-19 00:41:59 [TestNG-tests-2] INFO  tests.BaseTest - Validation error 'Required' verified under First Name.
+2026-08-19 00:41:59 [TestNG-tests-2] INFO  Utils.TestListener - PASSED TEST: testAddEmployeeEmptyFirstName
+2026-08-19 00:41:59 [TestNG-tests-2] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:41:59 [TestNG-tests-2] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:42:00 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testFooterLink
+2026-08-19 00:42:26 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:42:26 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:42:36 [TestNG-tests-2] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:42:36 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:42:36 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:42:36 [TestNG-tests-2] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:42:56 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:42:56 [TestNG-tests-2] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testInvalidLogin
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  tests.BaseTest - Executing Test Case #2: Invalid Login
+2026-08-19 00:43:05 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'InvalidUser' into element: By.name: username
+2026-08-19 00:43:05 [TestNG-tests-2] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:43:05 [TestNG-tests-2] INFO  tests.BaseTest - Pre-condition: Logging in for PIM tests
+2026-08-19 00:43:05 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:43:06 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'WrongPassword123' into element: By.name: password
+2026-08-19 00:43:06 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:06 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  Utils.TestListener - STARTED TEST: testOpenAddEmployeePage
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  tests.BaseTest - Executing Test Case #6: Open Add Employee Page
+2026-08-19 00:43:07 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:43:07 [TestNG-tests-1] INFO  Pages.BasePage - Retrieved text 'Invalid credentials' from element: By.cssSelector: .oxd-alert-content-text
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  tests.BaseTest - Invalid Login error message verified successfully.
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testInvalidLogin
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:43:08 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:43:11 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:43:14 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Add Employee']
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  Pages.BasePage - Element By.name: firstName is displayed: true
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  Pages.BasePage - Element By.name: lastName is displayed: true
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  tests.BaseTest - Add Employee page UI verified.
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  Utils.TestListener - PASSED TEST: testOpenAddEmployeePage
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:43:18 [TestNG-tests-2] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:43:21 [TestNG-tests-2] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:43:21 [TestNG-tests-2] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testValidLogin
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  tests.BaseTest - Executing Test Case #1: Valid Login
+2026-08-19 00:43:24 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:43:25 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:43:25 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:25 [TestNG-tests-2] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:43:27 [TestNG-tests-1] INFO  Pages.BasePage - Element By.xpath: //h6[text()='Dashboard'] is displayed: true
+2026-08-19 00:43:27 [TestNG-tests-1] INFO  tests.BaseTest - Valid Login verification successful.
+2026-08-19 00:43:27 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testValidLogin
+2026-08-19 00:43:28 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:43:28 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:43:31 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:43:31 [TestNG-tests-1] INFO  Utils.TestListener - Finished Suite Execution: Login Tests
+2026-08-19 00:43:31 [TestNG-tests-1] INFO  Utils.TestListener - Starting Suite Execution: Admin and Dashboard Tests
+2026-08-19 00:43:31 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:43:32 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:43:34 [TestNG-tests-2] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:43:34 [TestNG-tests-2] INFO  tests.BaseTest - Pre-condition: Logging in for PIM tests
+2026-08-19 00:43:34 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Utils.TestListener - STARTED TEST: testSearchEmployee
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  tests.BaseTest - Executing Test Case #4: Search Employee
+2026-08-19 00:43:35 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:43:44 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:43:44 [TestNG-tests-1] INFO  tests.BaseTest - Pre-condition: Logging in for Admin and Dashboard tests
+2026-08-19 00:43:44 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:43:45 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:43:45 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:45 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Employee List']
+2026-08-19 00:43:47 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'John' into element: By.xpath: //label[text()='Employee Name']/parent::div/following-sibling::div//input
+2026-08-19 00:43:47 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:47 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testVerifyAddUserPage
+2026-08-19 00:43:47 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:43:47 [TestNG-tests-1] INFO  tests.BaseTest - Executing Test Case #9: Verify Add User Page Elements
+2026-08-19 00:43:47 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='Admin']
+2026-08-19 00:43:48 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:43:52 [TestNG-tests-2] INFO  tests.BaseTest - Search employee verified successfully.
+2026-08-19 00:43:52 [TestNG-tests-2] INFO  Utils.TestListener - PASSED TEST: testSearchEmployee
+2026-08-19 00:43:52 [TestNG-tests-2] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:43:52 [TestNG-tests-2] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:43:55 [TestNG-tests-2] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:43:55 [TestNG-tests-2] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:43:56 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.xpath: //button[contains(.,'Add')]
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Pages.BasePage - Element By.xpath: //label[text()='User Role'] is displayed: true
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Pages.BasePage - Element By.xpath: //label[text()='Employee Name'] is displayed: true
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Pages.BasePage - Element By.xpath: //label[text()='Username'] is displayed: true
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Pages.BasePage - Element By.xpath: //label[text()='Password'] is displayed: true
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  tests.BaseTest - Add User form elements verified successfully.
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testVerifyAddUserPage
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:43:58 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:43:59 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:43:59 [TestNG-tests-1] INFO  tests.BaseTest - Initializing test execution...
+2026-08-19 00:44:05 [TestNG-tests-2] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:44:05 [TestNG-tests-1] INFO  tests.BaseTest - Browser launched: chrome
+2026-08-19 00:44:15 [TestNG-tests-1] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:44:15 [TestNG-tests-1] INFO  tests.BaseTest - Pre-condition: Logging in for Admin and Dashboard tests
+2026-08-19 00:44:15 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:44:15 [TestNG-tests-1] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:44:16 [TestNG-tests-1] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:44:16 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:44:16 [TestNG-tests-1] INFO  Utils.TestListener - STARTED TEST: testVerifySidebarMenu
+2026-08-19 00:44:16 [TestNG-tests-1] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:44:16 [TestNG-tests-1] INFO  tests.BaseTest - Executing Test Case #11: Verify Sidebar Menu UI
+2026-08-19 00:44:19 [TestNG-tests-1] INFO  tests.BaseTest - Sidebar menu items verified successfully.
+2026-08-19 00:44:19 [TestNG-tests-1] INFO  Utils.TestListener - PASSED TEST: testVerifySidebarMenu
+2026-08-19 00:44:19 [TestNG-tests-1] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:44:19 [TestNG-tests-1] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:44:19 [TestNG-tests-2] INFO  tests.BaseTest - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  tests.BaseTest - Pre-condition: Logging in for PIM tests
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'Admin' into element: By.name: username
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'admin123' into element: By.name: password
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Utils.TestListener - STARTED TEST: testSearchNonExistingEmployee
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Utils.TestListener - ==========================================
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  tests.BaseTest - Executing Test Case #5: Search Non-existing Employee
+2026-08-19 00:44:20 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //span[text()='PIM']
+2026-08-19 00:44:22 [TestNG-tests-1] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:44:22 [TestNG-tests-1] INFO  Utils.TestListener - Finished Suite Execution: Admin and Dashboard Tests
+2026-08-19 00:44:26 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.xpath: //a[text()='Employee List']
+2026-08-19 00:44:27 [TestNG-tests-2] INFO  Pages.BasePage - Entering text 'NonExistingUser999' into element: By.xpath: //label[text()='Employee Name']/parent::div/following-sibling::div//input
+2026-08-19 00:44:27 [TestNG-tests-2] INFO  Pages.BasePage - Clicking on element: By.cssSelector: button[type='submit']
+2026-08-19 00:44:28 [TestNG-tests-2] INFO  Pages.BasePage - Element By.xpath: //span[text()='No Records Found'] is displayed: true
+2026-08-19 00:44:28 [TestNG-tests-2] INFO  tests.BaseTest - 'No Records Found' message displayed as expected.
+2026-08-19 00:44:28 [TestNG-tests-2] INFO  Utils.TestListener - PASSED TEST: testSearchNonExistingEmployee
+2026-08-19 00:44:28 [TestNG-tests-2] INFO  Utils.TestListener - Success screenshot attached to Allure report.
+2026-08-19 00:44:28 [TestNG-tests-2] INFO  tests.BaseTest - Closing browser...
+2026-08-19 00:44:30 [TestNG-tests-2] INFO  tests.BaseTest - Test execution completed.
+2026-08-19 00:44:30 [TestNG-tests-2] INFO  Utils.TestListener - Finished Suite Execution: PIM Tests
